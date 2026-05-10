@@ -1,0 +1,310 @@
+python .\dqn_2.py
+Step #0.00 (0ms ?*RT. ?UPS, TraCI: 7ms, vehicles TOT 0 ACT 0 BUF 0)                      
+Starting fresh training...
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 13ms, vehicles TOT 1440 ACT 33 BUF 0)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 68ms, vehicles TOT 787 ACT 467 BUF
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 19ms, vehicles TOT 1440 ACT 34 BUF 0)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~470000.00UPS, TraCI: 110ms, vehicles TOT 597 ACT 470 BU
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.59e+04 |
+|    exploration_rate | 0.726     |
+| time/               |           |
+|    episodes         | 4         |
+|    fps              | 20        |
+|    time_elapsed     | 142       |
+|    total_timesteps  | 2880      |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.393     |
+|    n_updates        | 694       |
+-----------------------------------
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 9ms, vehicles TOT 1440 ACT 26 BUF 0)                
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 17ms, vehicles TOT 1440 ACT 28 BUF 0)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~442000.00UPS, TraCI: 65ms, vehicles TOT 712 ACT 442 BUF
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 17ms, vehicles TOT 1439 ACT 27 BUF 1)               
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -1.99e+04 |
+|    exploration_rate | 0.453     |
+| time/               |           |
+|    episodes         | 8         |
+|    fps              | 24        |
+|    time_elapsed     | 239       |
+|    total_timesteps  | 5760      |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.398     |
+|    n_updates        | 1414      |
+-----------------------------------
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 15ms, vehicles TOT 1439 ACT 27 BUF 1)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 74ms, vehicles TOT 788 ACT 467 BUF
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 14ms, vehicles TOT 1439 ACT 29 BUF 1)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 71ms, vehicles TOT 786 ACT 467 BUF
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.11e+04 |
+|    exploration_rate | 0.179     |
+| time/               |           |
+|    episodes         | 12        |
+|    fps              | 23        |
+|    time_elapsed     | 370       |
+|    total_timesteps  | 8640      |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.325     |
+|    n_updates        | 2134      |
+-----------------------------------
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 15ms, vehicles TOT 1440 ACT 29 BUF 0)               
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 17ms, vehicles TOT 1440 ACT 28 BUF 0)               
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 10ms, vehicles TOT 1439 ACT 24 BUF 1)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 72ms, vehicles TOT 788 ACT 467 BUF
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -1.88e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 16        |
+|    fps              | 24        |
+|    time_elapsed     | 464       |
+|    total_timesteps  | 11520     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.522     |
+|    n_updates        | 2854      |
+-----------------------------------
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 74ms, vehicles TOT 785 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 76ms, vehicles TOT 787 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~445000.00UPS, TraCI: 77ms, vehicles TOT 687 ACT 445 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 75ms, vehicles TOT 787 ACT 467 BUF
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.46e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 20        |
+|    fps              | 21        |
+|    time_elapsed     | 684       |
+|    total_timesteps  | 14400     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.224     |
+|    n_updates        | 3574      |
+-----------------------------------
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 19ms, vehicles TOT 1440 ACT 27 BUF 0)               
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 15ms, vehicles TOT 1439 ACT 26 BUF 1)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 90ms, vehicles TOT 786 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 71ms, vehicles TOT 787 ACT 467 BUF
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.44e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 24        |
+|    fps              | 20        |
+|    time_elapsed     | 823       |
+|    total_timesteps  | 17280     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.466     |
+|    n_updates        | 4294      |
+-----------------------------------
+Step #3600.00 (1ms ~= 1000.00*RT, ~27000.00UPS, TraCI: 13ms, vehicles TOT 1440 ACT 27 BUF 
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 74ms, vehicles TOT 786 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 76ms, vehicles TOT 785 ACT 467 BUF
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 14ms, vehicles TOT 1440 ACT 25 BUF 0)               
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.42e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 28        |
+|    fps              | 20        |
+|    time_elapsed     | 963       |
+|    total_timesteps  | 20160     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 15.2      |
+|    n_updates        | 5014      |
+-----------------------------------
+Step #3600.00 (1ms ~= 1000.00*RT, ~25000.00UPS, TraCI: 15ms, vehicles TOT 1440 ACT 25 BUF 
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 18ms, vehicles TOT 1439 ACT 24 BUF 1)               
+Step #3600.00 (2ms ~= 500.00*RT, ~233500.00UPS, TraCI: 145ms, vehicles TOT 787 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 103ms, vehicles TOT 785 ACT 467 BU
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.41e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 32        |
+|    fps              | 20        |
+|    time_elapsed     | 1116      |
+|    total_timesteps  | 23040     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.541     |
+|    n_updates        | 5734      |
+-----------------------------------
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 20ms, vehicles TOT 1440 ACT 28 BUF 0)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 102ms, vehicles TOT 786 ACT 467 BU
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 16ms, vehicles TOT 1440 ACT 25 BUF 0)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~468000.00UPS, TraCI: 65ms, vehicles TOT 789 ACT 468 BUF
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.41e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 36        |
+|    fps              | 20        |
+|    time_elapsed     | 1260      |
+|    total_timesteps  | 25920     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.385     |
+|    n_updates        | 6454      |
+-----------------------------------
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 19ms, vehicles TOT 1439 ACT 26 BUF 1)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 74ms, vehicles TOT 787 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~443000.00UPS, TraCI: 108ms, vehicles TOT 645 ACT 443 BU
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 52ms, vehicles TOT 786 ACT 467 BUF 654)             
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.54e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 40        |
+|    fps              | 19        |
+|    time_elapsed     | 1465      |
+|    total_timesteps  | 28800     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.581     |
+|    n_updates        | 7174      |
+-----------------------------------
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 14ms, vehicles TOT 1439 ACT 24 BUF 1)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 104ms, vehicles TOT 787 ACT 467 BU
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 87ms, vehicles TOT 787 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 83ms, vehicles TOT 786 ACT 467 BUF
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.62e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 44        |
+|    fps              | 19        |
+|    time_elapsed     | 1651      |
+|    total_timesteps  | 31680     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 1.13      |
+|    n_updates        | 7894      |
+-----------------------------------
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 92ms, vehicles TOT 788 ACT 467 BUF
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 60ms, vehicles TOT 787 ACT 467 BUF 653)             
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 14ms, vehicles TOT 1439 ACT 26 BUF 1)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~25000.00UPS, TraCI: 14ms, vehicles TOT 1440 ACT 25 BUF 
+Step #0.00----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 720      |
+|    ep_rew_mean      | -2.6e+04 |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 48       |
+|    fps              | 19       |
+|    time_elapsed     | 1773     |
+|    total_timesteps  | 34560    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.755    |
+|    n_updates        | 8614     |
+----------------------------------
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 12ms, vehicles TOT 1439 ACT 26 BUF 1)               
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 120ms, vehicles TOT 786 ACT 467 BU
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 11ms, vehicles TOT 1439 ACT 26 BUF 1)               
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 69ms, vehicles TOT 1376 ACT 197 BUF 64)             
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.51e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 52        |
+|    fps              | 20        |
+|    time_elapsed     | 1859      |
+|    total_timesteps  | 37440     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 1.33      |
+|    n_updates        | 9334      |
+-----------------------------------
+Step #3600.00 (2ms ~= 500.00*RT, ~233500.00UPS, TraCI: 85ms, vehicles TOT 783 ACT 467 BUF 
+Step #3600.00 (0ms ?*RT. ?UPS, TraCI: 9ms, vehicles TOT 1440 ACT 25 BUF 0)                
+Step #3600.00 (1ms ~= 1000.00*RT, ~24000.00UPS, TraCI: 10ms, vehicles TOT 1439 ACT 24 BUF 
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 66ms, vehicles TOT 786 ACT 467 BUF
+Step #0.00----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 720      |
+|    ep_rew_mean      | -2.5e+04 |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 56       |
+|    fps              | 20       |
+|    time_elapsed     | 1975     |
+|    total_timesteps  | 40320    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 1.5      |
+|    n_updates        | 10054    |
+----------------------------------
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 61ms, vehicles TOT 786 ACT 467 BUF
+Step #3600.00 (2ms ~= 500.00*RT, ~233500.00UPS, TraCI: 149ms, vehicles TOT 787 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~27000.00UPS, TraCI: 18ms, vehicles TOT 1440 ACT 27 BUF 
+Step #3600.00 (3ms ~= 333.33*RT, ~156000.00UPS, TraCI: 195ms, vehicles TOT 786 ACT 468 BUF
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.57e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 60        |
+|    fps              | 19        |
+|    time_elapsed     | 2190      |
+|    total_timesteps  | 43200     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 0.619     |
+|    n_updates        | 10774     |
+-----------------------------------
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 78ms, vehicles TOT 787 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 73ms, vehicles TOT 787 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 75ms, vehicles TOT 785 ACT 467 BUF
+Step #3600.00 (1ms ~= 1000.00*RT, ~467000.00UPS, TraCI: 71ms, vehicles TOT 787 ACT 467 BUF
+Step #0.00-----------------------------------
+| rollout/            |           |
+|    ep_len_mean      | 720       |
+|    ep_rew_mean      | -2.69e+04 |
+|    exploration_rate | 0.05      |
+| time/               |           |
+|    episodes         | 64        |
+|    fps              | 19        |
+|    time_elapsed     | 2415      |
+|    total_timesteps  | 46080     |
+| train/              |           |
+|    learning_rate    | 0.0005    |
+|    loss             | 1.3       |
+|    n_updates        | 11494     |
+-----------------------------------

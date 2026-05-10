@@ -1,0 +1,53 @@
+$ python .\dqn.py
+Step #0.00 (0ms ?*RT. ?UPS, TraCI: 1ms, vehicles TOT 0 ACT 0 BUF 0)                      
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Starting Training...
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 720      |
+|    ep_rew_mean      | -479     |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 4        |
+|    fps              | 19       |
+|    time_elapsed     | 151      |
+|    total_timesteps  | 2880     |
+| train/              |          |
+|    learning_rate    | 0.001    |
+|    loss             | 0.163    |
+|    n_updates        | 694      |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 720      |
+|    ep_rew_mean      | -600     |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 8        |
+|    fps              | 16       |
+|    time_elapsed     | 352      |
+|    total_timesteps  | 5760     |
+| train/              |          |
+|    learning_rate    | 0.001    |
+|    loss             | 0.0748   |
+|    n_updates        | 1414     |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 720      |
+|    ep_rew_mean      | -640     |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 12       |
+|    fps              | 14       |
+|    time_elapsed     | 577      |
+|    total_timesteps  | 8640     |
+| train/              |          |
+|    learning_rate    | 0.001    |
+|    loss             | 0.26     |
+|    n_updates        | 2134     |
+----------------------------------
+Training Complete. Model Saved.
+Final Test Total Reward: -959.98
